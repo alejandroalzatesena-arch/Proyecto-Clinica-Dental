@@ -1,4 +1,4 @@
-# 🦷 Clínica Dental Lumina — Landing page
+#  Clínica Dental Lumina — Landing page
 
 Sitio web de una clínica dental (una sola página con secciones ancladas), construido con
 **React + TypeScript + Vite**, formularios reactivos con **React Hook Form + Zod** y estilos
@@ -10,7 +10,7 @@ y mapa de la clínica) son **SVG propios** dibujados en el proyecto.
 
 ---
 
-## 🚀 Cómo ejecutar el proyecto
+##  Cómo ejecutar el proyecto
 
 Requisitos: **Node.js 20 o superior** (desarrollado y probado con Node 24) y npm.
 
@@ -36,7 +36,7 @@ npm run dev
 
 ---
 
-## 🧱 Stack y por qué
+##  Stack y por qué
 
 | Decisión                | Elección                                | Motivo                                                                                                                                                                                        |
 | ----------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -48,7 +48,7 @@ npm run dev
 
 ---
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 clinica-dental/
@@ -61,7 +61,7 @@ clinica-dental/
    ├─ index.css                   # Importa tokens + estilos base
    │
    ├─ styles/
-   │  ├─ tokens.css               # 🎨 Design tokens: color, tipografía, espaciado, sombras, movimiento
+   │  ├─ tokens.css               # Design tokens: color, tipografía, espaciado, sombras, movimiento
    │  └─ base.css                 # Reset, tipografía base, utilidades y @keyframes globales
    │
    ├─ types/
@@ -69,10 +69,10 @@ clinica-dental/
    │  └─ css.ts                   # CSSVariables: permite usar variables CSS en `style` con tipado
    │
    ├─ data/
-   │  └─ site.ts                  # ✍️ TODO el contenido editable del sitio (textos, servicios, testimonios, horarios)
+   │  └─ site.ts                  # TODO el contenido editable del sitio (textos, servicios, testimonios, horarios)
    │
    ├─ schemas/
-   │  └─ appointmentSchema.ts     # ✅ Esquema Zod del formulario + valores iniciales
+   │  └─ appointmentSchema.ts     #  Esquema Zod del formulario + valores iniciales
    │
    ├─ utils/
    │  ├─ cn.ts                    # Une clases condicionalmente
@@ -122,7 +122,7 @@ clinica-dental/
 
 ---
 
-## 📋 Secciones incluidas
+## Secciones incluidas
 
 1. **Header sticky** con logo, menú de navegación (resalta la sección activa), teléfono de
    contacto y botón **“Agendar cita”**. En móvil se convierte en un panel lateral con cierre
@@ -145,7 +145,7 @@ clinica-dental/
 
 ---
 
-## ✅ Formulario reactivo
+##  Formulario reactivo
 
 **Campos:** nombre completo, teléfono, email, servicio de interés (`select`), fecha preferida,
 mensaje (opcional) y consentimiento RGPD.
@@ -189,7 +189,7 @@ const onSubmit = async (values: AppointmentFormValues) => {
 
 ---
 
-## 🎨 Sistema de diseño
+##  Sistema de diseño
 
 Todo se controla desde `src/styles/tokens.css`:
 
@@ -214,7 +214,7 @@ opción en el desplegable del formulario.
 
 ---
 
-## ♿ Accesibilidad y rendimiento
+## Accesibilidad y rendimiento
 
 - HTML semántico: `header`, `main`, `section`, `footer`, `nav`, `figure/figcaption`, `address`,
   `blockquote`, `dl/dt/dd`.
@@ -228,7 +228,7 @@ opción en el desplegable del formulario.
   `unobserve` tras la primera aparición.
 - Ilustraciones en SVG (nítidas en cualquier pantalla y sin peticiones de red extra).
 
-## 📱 Responsive
+## Responsive
 
 Diseño *mobile first* con puntos de ruptura en **640 px**, **768 px**, **900 px**, **1024 px** y
 **1200 px**: 1 columna en móvil, 2 en tablet y 3-4 en escritorio, tipografía fluida y menú
@@ -236,11 +236,4 @@ lateral en pantallas pequeñas. El header mantiene su versión completa desde 10
 
 ---
 
-## 📝 Notas
 
-- El contenido (nombre, doctora, testimonios, importes, registro sanitario) es **de ejemplo**:
-  sustitúyelo por los datos reales de la clínica antes de publicar.
-- Los enlaces legales (`#aviso-legal`, `#privacidad`, `#cookies`) son marcadores: apúntalos a
-  las páginas reales cuando existan.
-- Las tipografías se cargan desde Google Fonts; si el usuario está sin conexión se usa el
-  *fallback* tipográfico del sistema y el diseño sigue siendo correcto.
